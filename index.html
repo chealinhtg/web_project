@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <strong>TravelMate Cambodia</strong>
+                <span>Discover Cambodia, Your Way</span>
+            </a>
+
+            <button class="menu-btn" onclick="toggleMenu()"&#9776;></button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="explore.html">Explore Cambodia</a></li>
+                <li><a href="quiz.html">Find My Destination</a></li>
+                <li><a href="wishlist.html">My Wishlist(<span id="wish-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <p class="tagline">Discover Cambodia, Your Way.</p>
+            <h1>Discover the Beauty of Cambodia.</h1>
+            <p class="hero-text">
+                Explore ancient temples, tropical islands, peaceful rivers, and mountain trails across th kingdom of Wonder
+            </p>
+
+            <form class="search-box" onsubmit="searchFromhome(event)">
+                <input type="text" id="home-search-input" placeholder="Where would you like to go?">
+                <button type="submit" class="btn btn-orange">Search</button>
+            </form>
+
+            <a href="explore.html" class="btn btn-green">Explore Destinations</a>
+        </div>
+    </section>
+
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Popular Destinations</h2>
+                    <p>Top places loved by visitors around the world</p>
+
+                    <a href="explore.html" class="link-arrow">View All &rarr;</a>
+                </div>
+            </div>
+            <div class="card-grid" id="popular-list"></div>
+        </div>
+    </section>
+
+
+    <section class="section section-beige">
+        <div class="container">
+            <div class="sections-center">
+                <h2>Explore by Category</h2>
+                <p>Choose the type of adventure that matches your style</p>
+            </div>
+
+            <div class="category-grid">
+                <a href="explore.html?category=nature" class="category-card">
+                    <div class="cat-icon">&#127795;</div>
+                    <h3>Nature</h3>
+                    <p>Waterfalls, rivers, and green forests</p>
+                </a>
+            
+
+            
+                <a href="explore.html?category=Beaches" class="category-card">
+                    <div class="cat-icon">&#127958;</div>
+                    <h3>Beaches</h3>
+                    <p>White sand islands and clear blue water</p>
+                </a>
+            
+
+                <a href="explore.html?category=History & Culture" class="category-card">
+                    <div class="cat-icon">&#127963;</div>
+                    <h3>History &amp; Culture</h3>
+                    <p>Ancient temples, palaces, and heritage</p>
+                </a>
+            
+
+            
+                <a href="explore.html?category=Adventure" class="category-card">
+                    <div class="cat-icon">&#9968;</div>
+                    <h3>Adventure</h3>
+                    <p>Highland peaks, trekking, and wildlife</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section">
+        <div class="container">
+            <div class="quiz-banner">
+                <img src="" alt="koh rong beach">
+                <div class="quiz-banner-text">
+                    <span class="badge-tag">Personalized Recommendations</span>
+                    <h2>Not sure where to go?</h2>
+                    <p>
+                        Answer 4 quick questions about your style, budget, favorite activities, and trip length. We will suggesst 3 destinations made for you.
+                    </p>
+                    <a href="quiz.html" class="btn btn-orange">Takes the Travel Quiz</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>TravelMate Cambodia</h3>
+                <p>Discover Cambodia, Your Way.</p>
+            </div>
+            
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href=index.html>Home</a></li>
+                    <li><a href="explore.htmlm">Explore Cambodia</a></li>
+                    <li><a href="quiz.html">Find My Destinations</a></li>
+                    <li><a href="wishlist.html">My Wishlist</a></li>
+                </ul>
+            </div>
+
+
+            <div>
+                <h4>Contact</h4>
+                <p>Email: hello@travelmate.com</p>
+                <p>Phone: +855 12 345 678</p>
+                <p>Phnom Penh, Cambodia</p>
+            </div>
+
+            <div>
+                <h4>Follow Us</h4>
+                <a href="https://facebook.com">Facebook</a>
+                <a href="https://instagram.com">Instagram</a>
+                <a href="https://telegram.com">Telegram</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelMate Cambodia. Fundamental Web Design Project.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
